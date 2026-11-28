@@ -1,0 +1,6 @@
+doorlock
+*.o
+users.dat
+config.dat
+access.log
+sim_sensors.dat
